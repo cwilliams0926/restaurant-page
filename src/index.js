@@ -1,1 +1,4 @@
-console.log("Test statement");
+import { generateHomeTab } from "./home.js";
+
+// Page load
+generateHomeTab();
