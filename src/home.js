@@ -26,6 +26,9 @@ export const generateHomeTab = () => {
   fridayHours.textContent = "Friday: 6am - 10pm";
   const saturdayHours = document.createElement("li");
   saturdayHours.textContent = "Saturday: 8am - 9pm";
+  const wednesdayAnnotation = document.createElement("p");
+  wednesdayAnnotation.textContent =
+    "Closed on Wednesday because no one should eat a boot on a Wednesday";
   hoursList.appendChild(sundayHours);
   hoursList.appendChild(mondayHours);
   hoursList.appendChild(tuesdayHours);
@@ -35,6 +38,7 @@ export const generateHomeTab = () => {
   hoursList.appendChild(saturdayHours);
   hoursSection.appendChild(hoursHeader);
   hoursSection.appendChild(hoursList);
+  hoursSection.appendChild(wednesdayAnnotation);
 
   const locationSection = document.createElement("section");
   const locationHeader = document.createElement("h2");
