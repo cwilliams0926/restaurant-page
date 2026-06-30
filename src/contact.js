@@ -9,7 +9,8 @@ export const generateContactPage = () => {
   contactHeader.textContent = "The Boot Man";
   const contactInfo = document.createElement("p");
   contactInfo.textContent =
-    "Chef, Manager, Owner<br>555-555-5555<br>realEmail@real.com";
+    "Chef, Manager, Owner \n555-555-5555 \n realEmail@real.com";
+  contactInfo.style.whiteSpace = "pre-line";
   contactContainer.appendChild(contactHeader);
   contactContainer.appendChild(contactInfo);
 
