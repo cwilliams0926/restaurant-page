@@ -1,8 +1,9 @@
-export const generateHomeTab = () => {
+export const generateHomePage = () => {
   const contentDiv = document.querySelector("div#content");
 
   const header = document.createElement("h1");
   header.textContent = "The Boot";
+
   const aboutSection = document.createElement("section");
   const aboutParagraph = document.createElement("p");
   aboutParagraph.textContent =
@@ -28,7 +29,7 @@ export const generateHomeTab = () => {
   saturdayHours.textContent = "Saturday: 8am - 9pm";
   const wednesdayAnnotation = document.createElement("p");
   wednesdayAnnotation.textContent =
-    "Closed on Wednesday because no one should eat a boot on a Wednesday";
+    "Closed on Wednesday because no one should eat a boot on a Wednesday.";
   hoursList.appendChild(sundayHours);
   hoursList.appendChild(mondayHours);
   hoursList.appendChild(tuesdayHours);

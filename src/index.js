@@ -1,4 +1,4 @@
-import { generateHomeTab } from "./home.js";
+import { generateHomePage } from "./home.js";
 
 // Page load
-generateHomeTab();
+generateHomePage();
