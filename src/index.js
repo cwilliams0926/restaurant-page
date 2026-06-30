@@ -1,3 +1,4 @@
+import "./style.css";
 import { generateHomePage } from "./home.js";
 import { generateMenuPage } from "./menu.js";
 import { generateContactPage } from "./contact.js";
