@@ -58,4 +58,8 @@ export const generateMenuPage = () => {
   contentDiv.appendChild(header);
   contentDiv.appendChild(beverageHeader);
   contentDiv.appendChild(beverageContainer);
+  contentDiv.appendChild(sideHeader);
+  contentDiv.appendChild(sideContainer);
+  contentDiv.appendChild(mainHeader);
+  contentDiv.appendChild(mainContainer);
 };

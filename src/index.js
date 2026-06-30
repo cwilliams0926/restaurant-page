@@ -4,14 +4,19 @@ import { generateMenuPage } from "./menu.js";
 // Page load
 generateHomePage();
 
+const contentDiv = document.querySelector("div#content");
+const homeTab = document.querySelector("#home-button");
+const menuTab = document.querySelector("#menu-button");
+const contactTab = document.querySelector("#contact-button");
+homeTab.addEventListener("click", clickHomeTab);
+menuTab.addEventListener("click", clickMenuTab);
+
 function clickHomeTab() {
-  const contentDiv = document.querySelector("div#content");
   contentDiv.replaceChildren();
   generateHomePage();
 }
 
 function clickMenuTab() {
-  const contentDiv = document.querySelector("div#content");
   contentDiv.replaceChildren();
   generateMenuPage();
 }
