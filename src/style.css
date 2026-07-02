@@ -45,6 +45,7 @@ body {
   min-height: 100vh;
   line-height: 1.5;
   font-family: var(--font-family);
+  background-color: var(--soft-blush);
 }
 
 .main-nav {
@@ -67,4 +68,34 @@ body {
 
 .nav-button:hover {
   color: color-mix(in srgb, var(--soft-blush), black 30%);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  color: var(--deep-mocha);
+}
+
+.content-header {
+  margin-top: 20px;
+  padding: 8px;
+  border: solid 2px var(--deep-mocha);
+  border-radius: 8px;
+}
+
+.section-header {
+  text-align: center;
+}
+
+.hours-list {
+  list-style-type: none;
+  text-align: center;
+}
+
+.annotation {
+  font-style: italic;
+  color: color-mix(in srgb, var(--deep-mocha), transparent 30%);
 }

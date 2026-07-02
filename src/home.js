@@ -35,7 +35,7 @@ export const generateHomePage = () => {
   saturdayHours.textContent = "Saturday: 8am - 9pm";
   const wednesdayAnnotation = document.createElement("p");
   wednesdayAnnotation.textContent =
-    "Closed on Wednesday because no one should eat a boot on a Wednesday.";
+    "* Closed on Wednesday because no one should eat a boot on a Wednesday.";
   wednesdayAnnotation.classList.add("annotation");
   hoursList.appendChild(sundayHours);
   hoursList.appendChild(mondayHours);
