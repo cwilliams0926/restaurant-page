@@ -3,6 +3,7 @@ export const generateContactPage = () => {
 
   const header = document.createElement("h1");
   header.textContent = "Contact Us";
+  header.classList.add("content-header");
 
   const contactContainer = document.createElement("div");
   const contactHeader = document.createElement("h3");
