@@ -3,16 +3,22 @@ export const generateHomePage = () => {
 
   const header = document.createElement("h1");
   header.textContent = "The Boot";
+  header.classList.add("content-header");
 
   const aboutSection = document.createElement("section");
+  aboutSection.classList.add("section", "about-section");
   const aboutParagraph = document.createElement("p");
   aboutParagraph.textContent =
     "The boot serves the finest delicacy of all, the dish that people from all lands travel for, our world famous boot. Who knows the number of men and women who have worn it. We don't even know if people eat it? This is a once-in-a-lifetime culinary journey!";
   aboutSection.appendChild(aboutParagraph);
 
   const hoursSection = document.createElement("section");
+  hoursSection.classList.add("section", "hours-section");
   const hoursHeader = document.createElement("h2");
+  hoursHeader.textContent = "Hours";
+  hoursHeader.classList.add("section-header");
   const hoursList = document.createElement("ul");
+  hoursList.classList.add("hours-list");
   const sundayHours = document.createElement("li");
   sundayHours.textContent = "Sunday: 8am - 9pm";
   const mondayHours = document.createElement("li");
@@ -30,6 +36,7 @@ export const generateHomePage = () => {
   const wednesdayAnnotation = document.createElement("p");
   wednesdayAnnotation.textContent =
     "Closed on Wednesday because no one should eat a boot on a Wednesday.";
+  wednesdayAnnotation.classList.add("annotation");
   hoursList.appendChild(sundayHours);
   hoursList.appendChild(mondayHours);
   hoursList.appendChild(tuesdayHours);
@@ -42,8 +49,10 @@ export const generateHomePage = () => {
   hoursSection.appendChild(wednesdayAnnotation);
 
   const locationSection = document.createElement("section");
+  locationSection.classList.add("section", "location-section");
   const locationHeader = document.createElement("h2");
   locationHeader.textContent = "Location";
+  locationHeader.classList.add("section-header");
   const locationParagraph = document.createElement("p");
   locationParagraph.textContent = "545 Boots Ln, Bootsville, TN";
   locationSection.appendChild(locationHeader);

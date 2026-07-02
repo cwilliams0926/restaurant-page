@@ -1,3 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --soft-blush: #f7dad9;
+  --dusty-taupe: #a5907e;
+  --olive-wood: #786452;
+  --deep-mocha: #443730;
+  --night-bordeaux: #550c18;
+
+  --font-family:
+    Roboto, system-ui, "Segoe UI", Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
 *,
 *::before,
 *::after {
@@ -30,16 +44,27 @@ body {
   align-items: center;
   min-height: 100vh;
   line-height: 1.5;
+  font-family: var(--font-family);
 }
 
-nav {
+.main-nav {
   width: 100vw;
+  height: 48px;
   display: flex;
   justify-content: center;
   gap: 16px;
+  background-color: var(--deep-mocha);
 }
 
-button {
+.nav-button {
   font-size: 1.1rem;
   padding: 4px;
+  background-color: transparent;
+  color: var(--soft-blush);
+  border: none;
+  cursor: pointer;
+}
+
+.nav-button:hover {
+  color: color-mix(in srgb, var(--soft-blush), black 30%);
 }

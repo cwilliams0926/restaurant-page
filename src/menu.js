@@ -3,10 +3,13 @@ export const generateMenuPage = () => {
 
   const header = document.createElement("h1");
   header.textContent = "Menu";
+  header.classList.add("content-header");
 
   const beverageHeader = document.createElement("h2");
   beverageHeader.textContent = "Beverages";
-  const beverageContainer = document.createElement("div");
+  beverageHeader.classList.add("section-header");
+  const beverageSection = document.createElement("section");
+  beverageSection.classList.add("section", "beverage-section");
 
   const shoey = document.createElement("div");
   const shoeyHeader = document.createElement("h3");
@@ -19,7 +22,7 @@ export const generateMenuPage = () => {
   shoey.appendChild(shoeyHeader);
   shoey.appendChild(shoeyDesc);
   shoey.appendChild(shoeyPrice);
-  beverageContainer.appendChild(shoey);
+  beverageSection.appendChild(shoey);
 
   const sideHeader = document.createElement("h2");
   sideHeader.textContent = "Sides";
@@ -57,7 +60,7 @@ export const generateMenuPage = () => {
 
   contentDiv.appendChild(header);
   contentDiv.appendChild(beverageHeader);
-  contentDiv.appendChild(beverageContainer);
+  contentDiv.appendChild(beverageSection);
   contentDiv.appendChild(sideHeader);
   contentDiv.appendChild(sideContainer);
   contentDiv.appendChild(mainHeader);
